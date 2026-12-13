@@ -1,0 +1,15 @@
+{
+  email {$ACME_EMAIL}
+}
+
+{$DOMAIN} {
+  encode zstd gzip
+  reverse_proxy pilotis:3000
+  request_body {
+    max_size 300KB
+  }
+  header {
+    Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    -Server
+  }
+}
