@@ -1,0 +1,16 @@
+{
+  "name": "pilotis",
+  "version": "4.1.0",
+  "description": "Plateforme de gestion d'entreprise : RH, stock, ventes, achats, trésorerie, administration",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "demo": "MODE=demo node --disable-warning=ExperimentalWarning server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/rules.test.js test/http.test.js test/admin.test.js"
+  },
+  "license": "UNLICENSED"
+}
